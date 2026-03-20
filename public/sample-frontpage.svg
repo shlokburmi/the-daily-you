@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="
+        1 0 0 0 0
+        0 1 0 0 0
+        0 0 1 0 0
+        0 0 0 0.18 0"/>
+    </filter>
+    <style>
+      .ink{fill:#1a1a1a}
+      .rule{stroke:#1a1a1a;stroke-opacity:0.25}
+      .paper{fill:#f5f0e8}
+    </style>
+  </defs>
+  <rect class="paper" x="0" y="0" width="960" height="540" rx="18"/>
+  <rect x="28" y="28" width="904" height="484" rx="14" fill="#f5f0e8" stroke="#1a1a1a" stroke-opacity="0.15"/>
+
+  <!-- Masthead -->
+  <text x="480" y="92" text-anchor="middle" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="2">THE DAILY YOU</text>
+  <line class="rule" x1="120" y1="112" x2="840" y2="112"/>
+
+  <text x="170" y="155" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="16" opacity="0.9">Saturday</text>
+  <text x="250" y="155" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="16" opacity="0.9">City: Your timezone</text>
+  <text x="720" y="155" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="16" opacity="0.9">Price: One day well lived</text>
+
+  <!-- Hero headline -->
+  <line class="rule" x1="120" y1="182" x2="840" y2="182"/>
+  <text x="120" y="225" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">Your day. Front page news.</text>
+  <text x="120" y="255" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" opacity="0.9">A personal summary, typeset with care.</text>
+  <line class="rule" x1="120" y1="275" x2="840" y2="275"/>
+
+  <!-- Columns -->
+  <g transform="translate(120,305)">
+    <rect x="0" y="0" width="250" height="170" fill="#f5f0e8" stroke="#1a1a1a" stroke-opacity="0.14"/>
+    <rect x="270" y="0" width="270" height="170" fill="#f5f0e8" stroke="#1a1a1a" stroke-opacity="0.14"/>
+    <rect x="565" y="0" width="235" height="170" fill="#f5f0e8" stroke="#1a1a1a" stroke-opacity="0.14"/>
+
+    <line class="rule" x1="250" y1="-10" x2="250" y2="190"/>
+    <line class="rule" x1="540" y1="-10" x2="540" y2="190"/>
+
+    <g fill="#1a1a1a" opacity="0.85" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+      <text x="18" y="28">Main article begins</text>
+      <text x="18" y="52">in three columns</text>
+      <text x="18" y="76">a drop cap, a</text>
+      <text x="18" y="100">grainy photo,</text>
+      <text x="18" y="124">and a weather report.</text>
+    </g>
+
+    <g fill="#1a1a1a" opacity="0.85" font-family="Georgia, 'Times New Roman', serif" font-size="14" transform="translate(270,0)">
+      <text x="18" y="28">Weather</text>
+      <text x="18" y="52">and market</text>
+      <text x="18" y="76">bits tucked</text>
+      <text x="18" y="100">beside editorial.</text>
+    </g>
+    <g fill="#1a1a1a" opacity="0.85" font-family="Georgia, 'Times New Roman', serif" font-size="14" transform="translate(565,0)">
+      <text x="18" y="28">Tomorrows</text>
+      <text x="18" y="52">outlook</text>
+      <text x="18" y="76">awaits</text>
+      <text x="18" y="100">on the footer.</text>
+    </g>
+  </g>
+
+  <!-- Grain -->
+  <rect x="0" y="0" width="960" height="540" rx="18" filter="url(#grain)" opacity="0.6"/>
+</svg>
+

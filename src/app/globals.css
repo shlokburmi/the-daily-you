@@ -3,31 +3,70 @@
 @tailwind utilities;
 
 :root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+  --paper-bg: #f5f0e8;
+  --ink: #1a1a1a;
+  --rule: rgba(26, 26, 26, 0.18);
+  --muted-ink: rgba(26, 26, 26, 0.72);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
+html,
+body {
+  height: 100%;
 }
 
 body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+  color: var(--ink);
+  background: var(--paper-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(26, 26, 26, 0.14);
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+}
+
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  /* Let the newspaper component define its own “paper” background. */
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Newspaper typography helpers used by the edition page. */
+.newspaper-columns {
+  column-count: 3;
+  column-gap: 28px;
+  column-rule: 1px solid rgba(26, 26, 26, 0.25);
+}
+
+.newspaper-dropcap::first-letter {
+  float: left;
+  font-family: var(--font-playfair);
+  font-size: 64px;
+  line-height: 0.9;
+  padding-right: 10px;
+  padding-top: 6px;
+  font-weight: 700;
+}
+
+.newspaper-dropcap p {
+  margin: 0 0 16px 0;
 }
